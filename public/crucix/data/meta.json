@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-29T15:11:35.160Z",
+  "generatedAt": "2026-11-29T22:29:48.009Z",
   "sources": {
     "github-trending": {
-      "ok": false,
-      "error": "HTTP 403"
+      "ok": true,
+      "count": 12
     },
     "earthquakes": {
       "ok": true,
-      "count": 15
+      "count": 14
     },
     "spaceflight-news": {
       "ok": true,
