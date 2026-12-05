@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:01:16.453Z",
+  "generatedAt": "2026-12-05T22:10:32.705Z",
   "sources": {
     "github-trending": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "earthquakes": {
       "ok": true,
-      "count": 11
+      "count": 15
     },
     "spaceflight-news": {
       "ok": true,
@@ -22,8 +22,8 @@
       "count": 3
     },
     "launches": {
-      "ok": false,
-      "error": "This operation was aborted"
+      "ok": true,
+      "count": 10
     },
     "hacker-news": {
       "ok": true,
@@ -50,12 +50,12 @@
       "error": "HTTP 400"
     },
     "worldbank-gdp": {
-      "ok": false,
-      "error": "HTTP 400"
+      "ok": true,
+      "count": 5
     },
     "usgs-significant": {
       "ok": true,
-      "count": 10
+      "count": 8
     },
     "spacex": {
       "ok": false,
