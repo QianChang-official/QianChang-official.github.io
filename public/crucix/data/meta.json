@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:42:12.750Z",
+  "generatedAt": "2026-12-06T12:55:00.231Z",
   "sources": {
     "github-trending": {
       "ok": true,
@@ -35,7 +35,7 @@
     },
     "gdelt": {
       "ok": false,
-      "error": "HTTP 429"
+      "error": "fetch failed"
     },
     "nasa-eonet": {
       "ok": true,
@@ -55,7 +55,7 @@
     },
     "usgs-significant": {
       "ok": true,
-      "count": 8
+      "count": 7
     },
     "spacex": {
       "ok": false,
