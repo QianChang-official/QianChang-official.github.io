@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:01:23.091Z",
+  "generatedAt": "2026-12-07T14:45:04.945Z",
   "sources": {
     "github-trending": {
       "ok": true,
@@ -50,12 +50,12 @@
       "error": "HTTP 400"
     },
     "worldbank-gdp": {
-      "ok": true,
-      "count": 5
+      "ok": false,
+      "error": "This operation was aborted"
     },
     "usgs-significant": {
       "ok": true,
-      "count": 7
+      "count": 5
     },
     "spacex": {
       "ok": false,
