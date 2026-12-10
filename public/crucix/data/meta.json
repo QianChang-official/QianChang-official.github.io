@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:30:40.071Z",
+  "generatedAt": "2026-12-10T22:01:25.446Z",
   "sources": {
     "github-trending": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "earthquakes": {
       "ok": true,
-      "count": 15
+      "count": 12
     },
     "spaceflight-news": {
       "ok": false,
@@ -50,12 +50,12 @@
       "error": "HTTP 400"
     },
     "worldbank-gdp": {
-      "ok": true,
-      "count": 5
+      "ok": false,
+      "error": "This operation was aborted"
     },
     "usgs-significant": {
       "ok": true,
-      "count": 3
+      "count": 2
     },
     "spacex": {
       "ok": false,
