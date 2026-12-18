@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:49:51.899Z",
+  "generatedAt": "2026-12-18T01:14:43.323Z",
   "sources": {
     "github-trending": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "earthquakes": {
       "ok": true,
-      "count": 8
+      "count": 7
     },
     "spaceflight-news": {
       "ok": true,
@@ -35,11 +35,11 @@
     },
     "gdelt": {
       "ok": false,
-      "error": "This operation was aborted"
+      "error": "HTTP 429"
     },
     "nasa-eonet": {
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 12
     },
     "opensky-military": {
       "ok": true,
