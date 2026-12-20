@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:48:28.271Z",
+  "generatedAt": "2026-12-20T01:42:08.828Z",
   "sources": {
     "github-trending": {
       "ok": true,
@@ -35,7 +35,7 @@
     },
     "gdelt": {
       "ok": false,
-      "error": "This operation was aborted"
+      "error": "fetch failed"
     },
     "nasa-eonet": {
       "ok": true,
