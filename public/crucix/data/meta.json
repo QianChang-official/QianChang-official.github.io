@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:05:28.733Z",
+  "generatedAt": "2026-12-20T23:06:12.910Z",
   "sources": {
     "github-trending": {
       "ok": true,
@@ -55,7 +55,7 @@
     },
     "usgs-significant": {
       "ok": true,
-      "count": 3
+      "count": 2
     },
     "spacex": {
       "ok": false,
