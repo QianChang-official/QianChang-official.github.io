@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:47:38.528Z",
+  "generatedAt": "2026-12-24T23:55:49.735Z",
   "sources": {
     "github-trending": {
       "ok": true,
@@ -35,11 +35,11 @@
     },
     "gdelt": {
       "ok": false,
-      "error": "HTTP 429"
+      "error": "This operation was aborted"
     },
     "nasa-eonet": {
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 12
     },
     "opensky-military": {
       "ok": true,
