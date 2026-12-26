@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T23:42:49.838Z",
+  "generatedAt": "2026-12-26T04:49:18.970Z",
   "sources": {
     "github-trending": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "earthquakes": {
       "ok": true,
-      "count": 7
+      "count": 6
     },
     "spaceflight-news": {
       "ok": true,
