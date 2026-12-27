@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T15:53:41.381Z",
+  "generatedAt": "2026-12-27T20:24:37.519Z",
   "sources": {
     "github-trending": {
-      "ok": true,
-      "count": 12
+      "ok": false,
+      "error": "HTTP 403"
     },
     "earthquakes": {
       "ok": true,
@@ -35,7 +35,7 @@
     },
     "gdelt": {
       "ok": false,
-      "error": "This operation was aborted"
+      "error": "HTTP 429"
     },
     "nasa-eonet": {
       "ok": true,
