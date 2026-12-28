@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-27T20:24:37.519Z",
+  "generatedAt": "2026-12-28T00:38:52.636Z",
   "sources": {
     "github-trending": {
-      "ok": false,
-      "error": "HTTP 403"
+      "ok": true,
+      "count": 12
     },
     "earthquakes": {
       "ok": true,
-      "count": 13
+      "count": 15
     },
     "spaceflight-news": {
       "ok": true,
@@ -35,7 +35,7 @@
     },
     "gdelt": {
       "ok": false,
-      "error": "HTTP 429"
+      "error": "This operation was aborted"
     },
     "nasa-eonet": {
       "ok": true,
